@@ -1,0 +1,27 @@
+[project]
+name = "commercelogica-mcp"
+version = "0.1.0"
+description = "MCP server for e-commerce software prices and marketplace seller fees read and dated by Commercelogica"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Commercelogica" }]
+requires-python = ">=3.11"
+dependencies = ["mcp>=2,<3", "httpx>=0.27"]
+keywords = ["mcp", "ecommerce", "saas", "pricing", "marketplace-fees", "shopify", "open-data"]
+
+[project.urls]
+Homepage = "https://commercelogica.com/data/"
+Source = "https://github.com/commercelogica/commercelogica-mcp"
+
+[project.scripts]
+commercelogica-mcp = "commercelogica_mcp.server:main"
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/commercelogica_mcp"]
