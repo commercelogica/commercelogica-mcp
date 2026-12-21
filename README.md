@@ -76,8 +76,8 @@ docker build -t commercelogica-mcp .
 docker run -i --rm commercelogica-mcp
 ```
 
-The image installs the PyPI release and runs the server over stdio. It needs no environment variables or
-secrets.
+The image is built from this repository and runs the server over stdio. It needs no API key, environment
+variables or secrets.
 
 ### From source
 
