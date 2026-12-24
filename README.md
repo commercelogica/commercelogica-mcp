@@ -1,5 +1,7 @@
 # Commercelogica MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-commercelogica-commercelogica-mcp-0c9f4fbb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-commercelogica-commercelogica-mcp-0c9f4fbb)
+
 <!-- mcp-name: io.github.commercelogica/commercelogica-mcp -->
 
 E-commerce software prices and US marketplace seller fees for AI assistants. Every price comes with the
